@@ -4,9 +4,9 @@
     "url": "https://www.tryamora.app",
     "icon": "https://icons.duckduckgo.com/ip3/www.tryamora.app.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -15,14 +15,16 @@
     "timeWeek": 372,
     "timeMonth": 404,
     "timeYear": 476,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-19": 0
+    }
   },
   {
     "name": "Admin Panel",
     "url": "https://admin.tryamora.app",
     "icon": "https://icons.duckduckgo.com/ip3/admin.tryamora.app.ico",
     "slug": "admin-panel",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
